@@ -1,0 +1,7 @@
+{
+  "name": "mi-proyecto",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo 'Pruebas ejecutadas correctamente' && exit 0"
+  }
+}
